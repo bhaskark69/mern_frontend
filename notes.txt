@@ -1,0 +1,80 @@
+<html> </html> => overall structure 
+<head> </head> => give information about the webpage,include internal or external css and javascript files,SEO concepts
+<body> </body> => content of your page
+ <title> </title> => give title of your page 
+                      => should be visible in the browser tab 
+<p>....</p> => used to represent some paragraph based content
+<b>  </b> => used to represent bold text or sentences
+<i>  </i> => used to represent realistic italic text or sentences
+<u>  </u> => used to get underline below the text or sentences
+<pre> </pre> => used to represent preformatted text(ex:poem,address)
+<a>  </a>  => It is used to redirect from one html page to another html page
+ ATTRIBUTES => functionality of the particular tag
+  href => To represent redirected html page path
+  target => It represent to open another page in the same tab or different tab
+  break tag <br/> => make new line for particular tag 
+
+   LIST TAGS:
+      1) <ul> => Unordered list(represented by symbols(disc,square,circle)) 
+      2) <ol> => Ordered list(represent by seq of numbers,alphabets,romans) 
+      3) <li> => List item 
+
+syntax:
+<ul>
+    <li>....</li>
+    <li>....</li>
+    .....
+</ul> 
+
+Table tags - It is used for representing report in table format
+<Table> =>used to create structure of the table
+
+╔══════════════════════════════════════════╗
+║           HTML TABLE STRUCTURE           ║
+╚══════════════════════════════════════════╝
+
+                 <table>
+                    |
+          ┌─────────┴─────────┐
+          |                   |
+        <tr>                <tr>
+     (First Row)         (Second Row)
+          |                   |
+     ┌────┴────┐         ┌────┴────┐
+     |         |         |         |
+   <th>      <th>      <td>      <td>
+     |         |         |         |
+  Heading 1  Heading 2  Data 1    Data 2
+
+
+╔══════════════════════════════════════════╗
+║               TAG MEANING                ║
+╠══════════════════════════════════════════╣
+║  <table>  → Creates a table              ║
+║  <tr>     → Creates a table row          ║
+║  <th>     → Creates a heading cell       ║
+║  <td>     → Creates a data cell          ║
+╚══════════════════════════════════════════╝
+
+Syntax:
+<table>
+    <tr>
+        <th>Heading 1</th>
+        <th>Heading 2</th>
+    </tr>
+    <tr>
+        <td>Data 1</td>
+        <td>Data 2</td>
+    </tr>
+</table>
+
+Colspan => used to split the columns
+Rowspan => used to split the Rows
+
+Form tags:
+=>Used to create a form with input fields
+=>submitting the data into database or some other purpose 
+
+<form> =>Used to represent the entire data inputs and submitting
+<input> =>Used to collect different forms of data
+<select> =>Used to choose any one item among the list
